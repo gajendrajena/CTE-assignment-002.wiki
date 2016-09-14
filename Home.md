@@ -1,7 +1,7 @@
-Task#1
+##Task#1
 
 Design a ruby class, an object of which has the behaviour of accept the following hash and constructs an ruby object like following mapping
-
+``
 Atributes                   data from the input hash
 ====================        =============================
 user_id                     user_id
@@ -11,11 +11,12 @@ pop_up                      silent
 publish_at                  effective_date
 target                      ‘gcm’/’apn’ if device is android/ios
 device_ids                  tokens_from_the_ios_or_android_key
-
+``
 
 
 Sample data hash 1
 =======================================
+``
 {
   "properties": {
     "user_id":43,
@@ -39,9 +40,10 @@ Sample data hash 1
     }
   }
 }
-
+``
 Sample data hash 2
 =======================================================
+``
 {
   "properties": {
     "user_id": 43,
@@ -66,9 +68,10 @@ Sample data hash 2
     }
   }
 }
-
+``
 Sample out puts
 =====================
+``
 payload 1:
   user_id: 49,
   message: "You have 10 notifications ",
@@ -86,14 +89,14 @@ payload 2:
   publish_at: '2015-07-21T06:28:36-05:00',
   target: 'gcm',
   device_id: 'e25454608b6097bc412be42ad9bf39797a698925d947b9d136cbb992f649cc96'
-
+``
 
 ## Task#2
 
 Create an instance method Array#my_map. This method has to copy the behavior of the original Array#map method.
 
 Examples
-
+``
 a = [1, 2, 3, 4]
 
 a.my_map do |x|
@@ -107,20 +110,20 @@ a.my_map(&:to_s)
 
 #=> ["1", "2", "3", "4"]
 
-
+``
 ## Task#2
 
 Create an instance method Array#sort_arr. This method has to copy the behavior of the original Array#sort method.
 
 Examples
-
+``
 a = [7, 2, 3, 4]
 
 a.sort_arr
 
 #=> [2, 3, 4, 7]
 
-
+``
 
 
 
